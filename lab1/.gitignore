@@ -1,5 +1,17 @@
+# Python cache files
 __pycache__/
-congig.py
-util.py
-model.py
-.venu/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Google Colab folder
+colab/
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE files
+.vscode/
